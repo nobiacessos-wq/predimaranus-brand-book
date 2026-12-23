@@ -1,0 +1,25 @@
+@font-face{font-family:Ubuntu;src:url(Ubuntu-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Ubuntu;src:url(Ubuntu-Medium.ttf);font-weight:500;font-display:swap}
+@font-face{font-family:"Taviraj Caps";src:url(TavirajCaps-Regular.ttf);font-weight:400;font-display:swap}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#4d000e;color:#fff;font:400 17px/27px Ubuntu,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.015em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+main{display:flex;flex-direction:column;justify-content:space-between;gap:48px;min-height:100vh;min-height:100svh;padding:40px max(24px,calc(50vw - 660px)) 72px;background:linear-gradient(rgb(0 0 0/.45),rgb(0 0 0/.45)),url(lugar-amarante.webp) center/cover}
+.logo{display:block}
+h1{margin:0 0 32px;font:400 clamp(44px,7.4vw,96px)/1.04 Ubuntu,sans-serif;letter-spacing:-.015em}
+.tv{display:block;font-family:"Taviraj Caps",Georgia,serif;text-transform:uppercase;letter-spacing:.02em}
+label{display:block;margin-bottom:12px;font-size:21px;line-height:30px}
+.linha{display:flex;gap:12px;max-width:560px}
+.campo{position:relative;flex:1}
+input,button{font:inherit;letter-spacing:inherit}
+input{width:100%;height:52px;padding:0 104px 0 18px;border:0;border-radius:8px;background:#fff;color:#111}
+button{border:0;border-radius:8px;font-weight:500;cursor:pointer}
+#ver{position:absolute;top:4px;right:4px;height:44px;padding:0 14px;background:none;color:#4d000e;font-size:16px}
+#ver:hover{background:#f1f1f1}
+#entrar{height:52px;min-width:120px;padding:0 26px;background:#bd1736;color:#fff}
+#entrar:hover{background:#4d000e}
+#entrar:disabled{cursor:default;background:#4d000e}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#ver:focus-visible{outline-color:#bd1736;outline-offset:-3px}
+#recado{min-height:27px;margin:12px 0 0;font-weight:500}
+.aviso{margin:0;padding:16px 24px;background:#fff;color:#4d000e;text-align:center}
+@media(max-width:560px){main{padding:24px 16px 40px}.linha{flex-direction:column}#entrar{width:100%}}
