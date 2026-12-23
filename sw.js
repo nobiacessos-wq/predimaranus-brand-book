@@ -1,5 +1,5 @@
 importScripts('entrada/cofre.js');
-const TIPOS = { html: 'text/html; charset=utf-8', css: 'text/css; charset=utf-8', js: 'text/javascript; charset=utf-8', json: 'application/json', svg: 'image/svg+xml', png: 'image/png', jpg: 'image/jpeg', webp: 'image/webp', ttf: 'font/ttf', pdf: 'application/pdf', zip: 'application/zip', md: 'text/plain; charset=utf-8' };
+const TIPOS = { html: 'text/html; charset=utf-8', css: 'text/css; charset=utf-8', js: 'text/javascript; charset=utf-8', json: 'application/json', svg: 'image/svg+xml', png: 'image/png', jpg: 'image/jpeg', webp: 'image/webp', ttf: 'font/ttf', pdf: 'application/pdf', zip: 'application/zip', md: 'text/plain; charset=utf-8', webmanifest: 'application/manifest+json' };
 const raiz = new URL(self.registration.scope);
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
